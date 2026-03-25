@@ -1,0 +1,91 @@
+/* General style */
+body {
+background-color: #f4f6f8;
+font-family: Arial, sans-serif;
+color: #333;
+margin: 0;
+}
+
+/* Container */
+.container {
+width: 700px;
+margin: 40px auto;
+}
+
+/* Card sections */
+.bio-section,
+.school-section,
+.marketing-section,
+.sustainability-section,
+.social-wrapper {
+background: white;
+padding: 30px;
+margin: 20px 0;
+border-radius: 10px;
+box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+text-align: center;
+}
+
+/* Titles */
+h1 {
+color: #2c3e50;
+}
+
+h2 {
+color: #3b82f6;
+}
+
+/* Profile image */
+#profile-pic {
+width: 120px;
+height: 120px;
+object-fit: cover;
+}
+
+.img-circle {
+border-radius: 50%;
+}
+
+/* Button */
+.btn-blue {
+display: inline-block;
+background-color: #3b82f6;
+color: white;
+padding: 10px 20px;
+border-radius: 5px;
+text-decoration: none;
+margin-top: 15px;
+transition: 0.3s;
+}
+
+.btn-blue:hover {
+background-color: #2563eb;
+}
+
+/* Social icons */
+.social-section {
+list-style: none;
+padding: 0;
+}
+
+.social-section li {
+display: inline;
+margin: 0 10px;
+}
+
+.social-section i {
+font-size: 30px;
+color: #3b82f6;
+transition: 0.3s;
+}
+
+.social-section i:hover {
+color: #2563eb;
+}
+
+/* Responsive design */
+@media (max-width: 720px) {
+.container {
+width: 90%;
+}
+}
